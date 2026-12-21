@@ -25,7 +25,7 @@ int main() {
     printf("\n_________________\n");
     printf("Dizi Elemanlarine indis Karesi eklndikten sonraki durumu");
     printf("\n_________________\n");
-    diziYazdır(sayi_Dizisi_1,sayi);
+    diziYazdir(sayi_Dizisi_1,sayi);
     free(sayi_Dizisi_1);
 
     sayi_Dizisi_1=(int *) malloc(sizeof(int)*sayi);

@@ -24,5 +24,10 @@ int main() {
             printf("%d satir bellek adresi : %p\n", k+1,mat[k]);
         }
     }
+    for (int i = 0; i < n; i++)
+    {
+        free(mat[i]);
+    }
+    free(mat);
     return 0;
 }

@@ -15,6 +15,7 @@ int main() {
     else
         printf("İstemiş olduğunuz bellek ayrıldı. Bellek başlangıç adresi: %p", list);
 
+    free(list);
 
     return 0;
 }

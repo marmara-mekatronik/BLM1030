@@ -25,6 +25,12 @@ int main() {
     matrisAl(matris, satirSayisi, sutunSayisi);
     matrisYazdir(matris, satirSayisi, sutunSayisi);
 
+    for (int i = 0; i < satirSayisi; i++)
+    {
+        free(matris[i]);
+    }
+    free(matris);
+
     return 0;
 }
 
