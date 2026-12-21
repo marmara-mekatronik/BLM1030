@@ -28,5 +28,10 @@ int main() {
         }
         printf("\n");
     }
+    for (int i = 0; i < satir; i++)
+    {
+        free(matris[i]);
+    }
+    free(matris);
     return 0;
 }
